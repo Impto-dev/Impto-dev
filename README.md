@@ -27,7 +27,7 @@ I'm a developer in the UK. I build and run Discord bots, web dashboards and nati
 
 The code is private, but you can add the bot from [wardn.tech](https://wardn.tech/).
 
-**Questions about Wardn?** Ask in [Wardn HQ](https://discord.gg/bUDQQV7mxc) or email [support@impto.tech](mailto:support@impto.tech).
+**Questions about Wardn?** Ask in [Wardn HQ](https://discord.gg/bUDQQV7mxc) or email [support@wardn.tech](mailto:support@wardn.tech).
 
 ## Tools I use
 
