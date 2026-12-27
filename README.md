@@ -11,7 +11,9 @@
 
 ## About me
 
-I'm a developer in the UK. I build and run Discord bots, web dashboards and native tools, and I look after the servers they live on.
+I'm a developer in the UK. I build and run Discord bots, web dashboards, open-source developer tools and native apps, and I look after the servers they live on.
+
+**Get in touch:** [contact@impto.tech](mailto:contact@impto.tech)
 
 ## Current focus: Wardn
 
@@ -23,11 +25,22 @@ I'm a developer in the UK. I build and run Discord bots, web dashboards and nati
 - Never asks for Administrator
 - Free to use, with Premium for backups, member restore and your own branding
 
-**Latest update:** [Wardn, refined](https://wardn.tech/changelog#2026-12-22) (22 December 2026). Every release is in the [changelog](https://wardn.tech/changelog).
+**What's new:** updates come out often, and they're all in the [changelog](https://wardn.tech/changelog).
 
 The code is private, but you can add the bot from [wardn.tech](https://wardn.tech/).
 
 **Questions about Wardn?** Ask in [Wardn HQ](https://discord.gg/bUDQQV7mxc) or email [support@wardn.tech](mailto:support@wardn.tech).
+
+## Open source: TraceGuard
+
+**[TraceGuard](https://github.com/Impto-dev/traceguard-cli)** shows what your AI coding agents can access. It reads your Claude Code and Codex settings, then tells you in plain words what they can do without asking you.
+
+- Flags risks such as readable secrets, unrestricted shell commands and tokens written in configs
+- Names the file and line for each finding, and suggests a fix
+- Read-only, and nothing leaves your computer
+- Free under Apache 2.0
+
+It's an early release (0.1.0). [Download it](https://github.com/Impto-dev/traceguard-cli/releases/latest) for Windows, macOS or Linux, or build it from source. So far, only the Windows version has been tried on a real computer.
 
 ## Tools I use
 
