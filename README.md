@@ -33,14 +33,16 @@ The code is private, but you can add the bot from [wardn.tech](https://wardn.tec
 
 ## Open source: TraceGuard
 
-**[TraceGuard](https://github.com/Impto-dev/traceguard-cli)** shows what your AI coding agents can access. It reads your Claude Code and Codex settings, then tells you in plain words what they can do without asking you.
+**[TraceGuard](https://github.com/Impto-dev/traceguard-cli)** shows what your AI coding agents can access. It reads your Claude Code, Codex and Antigravity CLI settings, then tells you in plain words what they can do without asking you.
 
 - Flags risks such as readable secrets, unrestricted shell commands and tokens written in configs
 - Names the file and line for each finding, and suggests a fix
+- Shows what changed since an earlier scan
+- Can check pull requests and point out changes that let agents do more
 - Read-only, and nothing leaves your computer
 - Free under Apache 2.0
 
-It's an early release (0.1.0). [Download it](https://github.com/Impto-dev/traceguard-cli/releases/latest) for Windows, macOS or Linux, or build it from source. So far, only the Windows version has been tried on a real computer.
+It's still early, with new versions coming out often. [Download the latest](https://github.com/Impto-dev/traceguard-cli/releases/latest) for Windows, macOS or Linux, or build it from source. So far, only the Windows version has been tried on a real computer.
 
 ## Tools I use
 
