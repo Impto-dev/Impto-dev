@@ -9,7 +9,7 @@
   <a href="https://github.com/Impto-dev"><img src="https://img.shields.io/github/followers/Impto-dev?label=Follow&style=for-the-badge&logo=github&color=1a1a23" alt="GitHub followers" /></a>
 </div>
 
-**I build security-focused Discord bots and open-source developer tools, and run the servers behind them.**
+**I build a security-first Discord bot, a map editor for Garry's Mod and open-source developer tools.**
 
 I'm based in the United Kingdom.
 
@@ -36,6 +36,23 @@ The code is private, but you can add the bot from [wardn.tech](https://wardn.tec
 
 **Questions about Wardn?** Ask in [Wardn HQ](https://discord.gg/bUDQQV7mxc) or email [support@wardn.tech](mailto:support@wardn.tech).
 
+## Open source: Brushwork Editor
+
+**[Brushwork Editor](https://github.com/Impto-dev/brushwork)** is a map editor for Garry's Mod that feels more like Blender than Hammer. Beginner mode guides you through a first map, and Advanced has every tool.
+
+<a href="https://github.com/Impto-dev/brushwork"><img src="assets/brushwork.webp" width="100%" alt="A subway station open in Brushwork Editor" /></a>
+
+<sub>Real screen. <a href="https://github.com/Impto-dev/brushwork/releases">Try Brushwork</a></sub>
+
+- See your lighting while you build, without compiling
+- Link buttons, doors and lamps, and try them without starting the game
+- Shape land, and use your own Blender models as props
+- Open a Workshop map from its link and edit a copy
+- Let Claude Code or Codex build with you, if you want that
+- Free under GPL-3.0
+
+It's very early: 0.1.0 is a test version for Windows 10 and 11. Keep copies of maps you care about.
+
 ## Open source: TraceGuard
 
 **[TraceGuard](https://github.com/Impto-dev/traceguard-cli)** shows what your AI coding agents can access. It reads your Claude Code, Codex and Antigravity CLI settings, then tells you in plain words what they can do without asking you.
@@ -61,6 +78,7 @@ It's still early, with new versions coming out often. [Download the latest](http
   <img src="https://img.shields.io/badge/Node.js-1a1a23?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" />
   <img src="https://img.shields.io/badge/discord.js-1a1a23?style=for-the-badge&logo=discord&logoColor=white" alt="discord.js" />
   <img src="https://img.shields.io/badge/SQLite-1a1a23?style=for-the-badge&logo=sqlite&logoColor=white" alt="SQLite" />
+  <img src="https://img.shields.io/badge/Rust-1a1a23?style=for-the-badge&logo=rust&logoColor=white" alt="Rust" />
   <img src="https://img.shields.io/badge/C%2B%2B-1a1a23?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++" />
   <img src="https://img.shields.io/badge/Python-1a1a23?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
   <img src="https://img.shields.io/badge/Luau-1a1a23?style=for-the-badge&logo=lua&logoColor=white" alt="Luau" />
