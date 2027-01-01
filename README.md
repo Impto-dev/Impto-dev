@@ -51,7 +51,7 @@ The code is private, but you can add the bot from [wardn.tech](https://wardn.tec
 - Let Claude Code or Codex build with you, if you want that
 - Free under GPL-3.0
 
-It's very early: 0.1.0 is a test version for Windows 10 and 11. Keep copies of maps you care about.
+It's very early: 0.2.0 is a test version for Windows 10 and 11. Keep copies of maps you care about.
 
 ## Open source: TraceGuard
 
